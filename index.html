@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do List</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+            min-height: 100vh;
+        }
+
+        .card-todo {
+            background: rgba(255, 255, 255, 0.92);
+            border-radius: 1rem;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container py-5" style="max-width: 500px;">
+        <div class="card-todo p-4">
+            <h1 class="text-center mb-4">Mi Lista de Tareas</h1>
+
+            <div class="input-group mb-3">
+                <input type="text" id="tarea" class="form-control" placeholder="Escribe una tarea...">
+                <button class="btn btn-primary" onclick="agregarTarea()">Agregar</button>
+            </div>
+
+            <ul id="lista" class="list-group"></ul>
+        </div>
+    </div>
+
+    <script src="js/todolist.js"></script>
+</body>
+
+</html>
